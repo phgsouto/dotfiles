@@ -1,0 +1,33 @@
+set atblanks
+set cutfromcursor
+set nohelp
+set softwrap
+set tabsize 4
+set tabstospaces
+include "/usr/share/nano/*.nanorc"
+set speller "aspell -x -c"
+set constantshow
+set linenumbers
+set casesensitive
+set historylog
+set positionlog
+set zap
+set autoindent
+set indicator
+set minibar
+set guidestripe 100        # faint vertical line at col 100
+set nonewlines
+set autoindent
+
+### COLORS ###
+set numbercolor yellow,normal
+set stateflags             # show [Modified] / [i] / [M] flags in title
+set titlecolor bold,white,blue
+set statuscolor bold,white,green
+set errorcolor bold,white,red
+set selectedcolor ,magenta
+set stripecolor ,black
+set scrollercolor cyan
+set promptcolor lightwhite,lightblack
+set keycolor cyan
+set functioncolor cyan
