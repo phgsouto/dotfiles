@@ -17,14 +17,7 @@ else
     export PAGER=less
 fi
 
-USER_NAME=$(whoami)
-PRE_TEXT=''
-
-if [ "$USER_NAME" = "root" ]; then
-        PRE_TEXT="\e[1m\e[43mroot\e[0m "
-fi
-
-
+# set prompt for normal users and root
 if [[ ${EUID} == 0 ]] ; then
     PS1='\[\033[01;31m\]\h\[\033[01;34m\] \W \$\[\033[00m\] '
 else
