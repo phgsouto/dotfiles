@@ -6,6 +6,7 @@ declare -A files=(
     ["bashrc"]="$HOME/.bashrc"
     ["nanorc"]="$HOME/.nanorc"
     ["fastfetch_config.jsonc"]="$HOME/.config/fastfetch/config.jsonc"
+    ["profile"]="$HOME/.profile"
 )
 
 function create_link() {
