@@ -1,9 +1,21 @@
+
+# history controls...
 HISTCONTROL=ignoreboth
 shopt -s histappend
 HISTSIZE=1000
 HISTFILESIZE=2000
+
+# life improvement variables...
 shopt -s checkwinsize
 export EDITOR=nano
+
+# check if we have batcat and use it, if not, stick with less
+if [ $(which batcat) ]; then
+    export PAGER=batcat
+    BAT_PAGER=less
+else
+    export PAGER=less
+fi
 
 USER_NAME=$(whoami)
 PRE_TEXT=''
@@ -37,9 +49,12 @@ export GCC_COLORS='error=01;31:warning=01;35:note=01;36:caret=01;32:locus=01:quo
 # some more ls aliases
 alias ll='ls -Alh'
 alias l='ls -CF'
-alias ff='fastfetch'
 
 # git aliases
 alias gl='git log'
 alias gc='git commit'
 alias ga='git add'
+
+# other useful aliases
+alias ff='fastfetch'
+alias cat='batcat'
