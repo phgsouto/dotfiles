@@ -38,3 +38,8 @@ export GCC_COLORS='error=01;31:warning=01;35:note=01;36:caret=01;32:locus=01:quo
 alias ll='ls -Alh'
 alias l='ls -CF'
 alias ff='fastfetch'
+
+# git aliases
+alias gl='git log'
+alias gc='git commit'
+alias ga='git add'
