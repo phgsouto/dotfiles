@@ -7,21 +7,13 @@ declare -A files=(
     ["nanorc"]="$HOME/.nanorc"
     ["fastfetch_config.jsonc"]="$HOME/.config/fastfetch/config.jsonc"
     ["profile"]="$HOME/.profile"
+    ["tmux.conf"]="$HOME/.config/tmux/tmux.conf"
+    ["vimrc"]="$HOME/.config/vim/vimrc"
 )
 
-function create_link() {
-    FILE=$1
-    DEST=$2
-    if [[ -e "$FILE" || -L "$FILE" ]]; then
-        echo "$FILE already exists, nothing to do."
-    else
-        ln -s $FILE $DEST
-        if [$_ -eq 0]; then
-            echo "Created symlink from $1 to $2. SUCCESS."
-        fi
-    fi
-}
-
 for file in "${!files[@]}"; do
-    create_link "$SCRIPT_DIR/$file" "${files[$file]}"
+    file_name_orig="$SCRIPT_DIR/$file"
+    file_name_dest="${files[$file]}"
+    mkdir -p $(dirname $file_name_dest)
+    ln -snf "$SCRIPT_DIR/$file" "${files[$file]}"
 done
