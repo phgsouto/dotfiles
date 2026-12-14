@@ -10,9 +10,9 @@ shopt -s checkwinsize
 export EDITOR=nano
 
 # check if we have batcat and use it, if not, stick with less
-if [ $(which batcat) ]; then
-    export PAGER=batcat
-    BAT_PAGER=less
+if [[ $(which bat &> /dev/null) ]]; then
+    export PAGER=bat
+    export BAT_PAGER='less -R'
 else
     export PAGER=less
 fi
@@ -47,7 +47,8 @@ alias l='ls -CF'
 alias gl='git log'
 alias gc='git commit'
 alias ga='git add'
+alias gs='git status'
 
 # other useful aliases
 alias ff='fastfetch'
-alias cat='batcat'
+alias cat='bat'
