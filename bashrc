@@ -52,3 +52,4 @@ alias gs='git status'
 # other useful aliases
 alias ff='fastfetch'
 alias cat='bat'
+alias newpwd='curl "https://www.random.org/passwords/?num=1&len=32&format=plain&rnd=new"'
