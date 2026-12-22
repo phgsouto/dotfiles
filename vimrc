@@ -16,4 +16,3 @@ set showmode
 set showcmd
 set cursorline
 filetype plugin on
-
