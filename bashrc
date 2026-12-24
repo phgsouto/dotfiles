@@ -9,6 +9,9 @@ HISTFILESIZE=2000
 shopt -s checkwinsize
 export EDITOR=nano
 
+# path
+PATH=$PATH:~/bin
+
 # check if we have batcat and use it, if not, stick with less
 if [[ $(which bat &> /dev/null) ]]; then
     export PAGER=bat
