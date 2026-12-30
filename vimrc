@@ -1,18 +1,30 @@
-colorscheme zaibatsu
-set nocompatible
-syntax on
+NoMatchParen
+colorscheme desert
+filetype plugin on
+set autoindent
+set backspace=indent,eol,start
+set cursorline
+set encoding=utf-8
+set expandtab
+set hlsearch
+set ignorecase
+set incsearch
+set laststatus=2
 set modelines=0
+set nobackup
+set nocompatible
+set noswapfile
+set nowb
 set number
 set ruler
-set visualbell
-set encoding=utf-8
-set tabstop=4
+set scrolloff=5
 set shiftwidth=4
-set softtabstop=4
-set expandtab
-set ttyfast
-set laststatus=2
-set showmode
 set showcmd
-set cursorline
-filetype plugin on
+set showmode
+set smartcase
+set smartindent
+set softtabstop=4
+set tabstop=4
+set ttyfast
+set visualbell
+syntax on
