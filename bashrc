@@ -20,11 +20,20 @@ else
     export PAGER=less
 fi
 
+# Colors..
+BRED='\e[1;31m'
+BGRN='\e[1;32m'
+BYEL='\e[1;33m'
+BBLU='\e[1;34m'
+BMAG='\e[1;35m'
+BCYN='\e[1;36m'
+CRESET='\e[0m'
+
 # set prompt for normal users and root
 if [[ ${EUID} == 0 ]] ; then
-    PS1='\[\033[01;31m\]\h\[\033[01;34m\] \W \$\[\033[00m\] '
+    PS1="\[${BCYN}\][\D{%F %T}] \[${BRED}\]\h \[${BBLU}\]\w\[${CRESET}\] \\$ "
 else
-    PS1='\[\033[01;32m\]\u@\h\[\033[01;34m\] \w \$\[\033[00m\] '
+    PS1="\[${BCYN}\][\D{%F %T}] \[${BGRN}\]\u@\h \[${BBLU}\]\w\[${CRESET}\] \\$ "
 fi
 
 # enable color support of ls and also add handy aliases
