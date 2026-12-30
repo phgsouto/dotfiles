@@ -1,6 +1,6 @@
-NoMatchParen
 colorscheme desert
 filetype plugin on
+let loaded_matchparen = 1
 set autoindent
 set backspace=indent,eol,start
 set cursorline
